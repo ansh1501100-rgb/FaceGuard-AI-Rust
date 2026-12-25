@@ -1,0 +1,10 @@
+target/
+dist/
+runtime/
+models/
+*.log
+*.pdb
+.env
+.env.*
+.DS_Store
+Thumbs.db
