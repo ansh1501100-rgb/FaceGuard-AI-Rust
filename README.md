@@ -2,6 +2,15 @@
 
 Native **Rust** v2.0 rewrite of FaceGuard AI — an ultra-low-RAM Windows webcam presence guard with live hand skeleton gesture detection, DPAPI-encrypted face enrollment storage, system tray integration, and global hotkeys.
 
+## Download (Windows x64)
+
+Portable release with `FaceGuard-AI.exe`, ONNX models, runtime DLLs, and assets included:
+
+1. Go to the **[Latest Release](https://github.com/ansh1501100-rgb/FaceGuard-AI-Rust/releases/latest)** (or click **[Direct Download: `FaceGuard-AI-Rust-v2.0.0-win-x64.zip`](https://github.com/ansh1501100-rgb/FaceGuard-AI-Rust/releases/latest/download/FaceGuard-AI-Rust-v2.0.0-win-x64.zip)**, ~50 MB).
+2. Right-click the ZIP → **Extract All...** (keep all extracted folders next to the `.exe`).
+3. Run **`FaceGuard-AI.exe`** and follow the quick face-enrollment guide.
+4. If Windows SmartScreen warns about an unrecognized app, click **More info** → **Run anyway**.
+
 ## Key Features
 
 - **Native Performance & Ultra-Low Memory**: Built with `eframe` / `egui`, `nokhwa` (MSMF camera capture), `ort` (dynamic ONNX Runtime), and native `windows-sys` Win32 APIs.
